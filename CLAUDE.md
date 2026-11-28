@@ -22,6 +22,7 @@ Pure TypeScript library without runtime dependencies: pain.008 files, SEPA chara
 | `scripts/fix-declarations.mjs`          | Rewrites `.ts` imports in the emitted `.d.ts` files |
 | `manual_tests/`, `FEATURES_REQUIRED.md` | Hand tests, critical paths                          |
 | `README.md`                             | Usage and limits                                    |
+| `docs/`                                 | Open work orders (German)                           |
 
 ## Tests
 
